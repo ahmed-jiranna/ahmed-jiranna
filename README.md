@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋
 
-<!--
-**ahmed-jiranna/ahmed-jiranna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CTO & Co-Founder at JIRANNA.
 
-Here are some ideas to get you started:
+I am a Senior Software Engineer with 14+ years of experience building scalable software solutions using .NET and Flutter.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently focused on building JIRANNA, a community-powered commerce platform that helps people unlock better prices through collective purchasing power.
+
+## Tech Stack
+
+- .NET
+- Flutter
+- SQL Server
+- Firebase
+- Azure
+- GitHub Actions
+
+## Current Focus
+
+🚀 Building JIRANNA  
+📱 Mobile Apps  
+☁️ Backend Architecture  
+🤝 Product Development
+
+## Contact
+
+📧 ahmeds@jiranna.com
